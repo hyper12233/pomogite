@@ -1,0 +1,140 @@
+body{
+    background: url(images.обоиКот.jpg) center/cover fixed; 
+}
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+
+
+.header{
+    position: fixed;
+    width: 100%;
+    background-color: pink;
+    z-index: 999;
+    padding: 30px;
+}
+
+.header__wrapper{
+    max-width: 1069px;
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.header__list{
+    display: flex;
+    list-style: none;
+    justify-content:space-between ;
+}
+
+.header__nav *{
+    margin-left: 12px;
+    margin-right: 12px;
+}
+
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    position: absolute;
+    left: 0;
+    width: 100px; 
+    height: 52px;
+}
+
+.header__list-link {
+    front-size: 19px;
+    font-weight:900;
+    text-decoration: none;
+    color: rgb(172, 110, 34);
+    
+}
+
+.header__list-link.active{
+    color: brown;
+    border-bottom: 3px solid var(purple);
+    padding-bottom: 10px;
+}
+
+.header__list-link:hover{
+    color: white;
+}
+.header__list-link {
+    font-family: "DM Sans" sans-serif;
+}
+
+.header__list-link {
+    font-family: "DM Sanse" sans-serif;
+} 
+
+.hero__container{
+position: relative;
+}
+
+.hero__content{
+    max-width: 456px;
+    padding-block: 70px;
+    line-height: 25px;
+}
+
+ .hero__image{
+    position: absolute;
+    top: 0;
+    right: -55px;
+    bottom: -10x;
+    left: 450px;
+    margin-top: 90px;
+ }
+
+ .hero__tittle{
+    font-weight: 500px;
+    font-size: 25px;
+    letter-spacing: -2,7;
+    line-height: 40px
+ }
+
+ .hero__desc {
+    font-family: "Mulish",sans-serif;
+    font-size: 20px;
+    letter-spacing: -0,62px;
+    line-height: 30px;
+    color: grey;
+    margin-top: 30px;
+
+ }
+
+ .feature{
+    padding-block: 25px ;
+ }
+
+ .feature__container{
+    display: flex;
+    flex-direction: column;
+    gap: 68px;
+ }
+
+ .feature{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+ }
+
+ .feature__content{
+    display: flex;
+    flex-direction: column;
+    max-width: 458px;
+    gap: 30px;
+ }
+
+ .feature__desc{
+    font-family: "Mulish,sans-serif";
+
+ }
+

@@ -1,0 +1,51 @@
+body {
+    background: url('https://placedog.net/1920/1080') center/cover fixed;
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+.header{
+    padding: 30px;
+}
+.header__wrapper {
+    max-width: 1069px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.header__list {
+    display: flex;
+    list-style:none;
+    justify-content: space-between;
+}
+.header__nav *{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    position: absolute;
+    left: 0;
+    width: 50px;
+    height: 50px;
+}
+
+.header__list-link{
+    font-size: 18px;
+    text-decoration: none;
+    text-shadow: -1px -1px 0 white, 1px -1px 0 white, -1px 1px 0 white, 1px 1px 0 white;
+    color: black;
+    transition: color 0.3s ease;
+}
+
+.header__list-link:hover {
+    color: red;
+}
